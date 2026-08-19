@@ -1,0 +1,31 @@
+# Binaries for programs and tests
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+
+# Test binary, test coverage, and temporary artifacts
+*.test
+*.out
+coverage.html
+
+# Go workspace file
+go.work
+
+# macOS specific files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE / Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
